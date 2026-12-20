@@ -1,0 +1,41 @@
+.logo {
+    width: 5rem;
+    height: auto;}
+.body-bg {
+    background-image: url('../images/БЭКГРАУНД.jpg');
+    width: 100%;}
+.certificate{
+    width: 13rem;}
+.photo-razdelov{
+    width: 333px;
+    border-radius: 10px;}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center !important;}
+.navbar-custom {
+    background-color: #030D2680;
+}
+.col-auto {
+    margin-top: 5rem;}
+.navbar-icons{
+    width: 4rem;
+    margin-left: 15rem;}
+#icon-home{
+    width: 4.4rem;
+    margin-left: 15rem;
+    filter: blur(10px);
+}
+#icon-search{
+    width: 3.7rem;
+    margin-left: 15rem;}
+#icon-fav{
+    width: 4rem;
+    margin-left: 15rem;}
+#icon-profile{
+    width: 4rem;
+    margin-left: 15rem;}
+
+#navbar{
+    position: fixed;
+    width: 100%;}
