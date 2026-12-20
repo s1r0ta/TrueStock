@@ -1,5 +1,8 @@
 .logo {
+<<<<<<< HEAD
     margin-left: 20px;
+=======
+>>>>>>> 88036f8 (add navbar)
     width: 5rem;
     height: auto;}
 .body-bg {
@@ -15,7 +18,11 @@
     flex-wrap: wrap;
     justify-content:center !important;}
 .navbar-custom {
+<<<<<<< HEAD
     background-color: #030d26;
+=======
+    background-color: #030D2680;
+>>>>>>> 88036f8 (add navbar)
 }
 .col-auto {
     margin-top: 5rem;}
@@ -24,9 +31,17 @@
     margin-left: 15rem;}
 #icon-home{
     width: 4.4rem;
+<<<<<<< HEAD
     margin-left: 10rem;}
 #icon-search{
     width: 3.5rem;
+=======
+    margin-left: 15rem;
+    filter: blur(10px);
+}
+#icon-search{
+    width: 3.7rem;
+>>>>>>> 88036f8 (add navbar)
     margin-left: 15rem;}
 #icon-fav{
     width: 4rem;
@@ -34,6 +49,7 @@
 #icon-profile{
     width: 4rem;
     margin-left: 15rem;}
+<<<<<<< HEAD
 #reg-btn{
     margin-left: 10rem;
     color: white;
@@ -41,6 +57,8 @@
     border-radius: 30px;
     width: 10rem;
 }
+=======
+>>>>>>> 88036f8 (add navbar)
 
 #navbar{
     position: fixed;
